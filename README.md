@@ -1,46 +1,67 @@
-# Food Circle — Premium Dining Landing Page
+# Food Circle — Restaurant & Culinary Landing Page
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-Framework-7952B3?logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-
-## Overview
-**Food Circle** is a responsive restaurant and dining web landing page crafted to present culinary menus, chef specialties, dining reservations, and customer reviews with a modern aesthetic.
+> **Classification**: Front-End Web Development Practice Project  
+> **Core Concepts**: Visual Hierarchy, Responsive Media Layouts, Culinary Menu Showcase, Brand Aesthetics
 
 ---
 
-## Key Features
-* **Hero Banner**: Engaging welcome section with call-to-action buttons.
-* **Menu Showcase**: Categorized food and beverage cards with imagery and descriptions.
-* **Responsive Navigation Bar**: Collapsible mobile menu with smooth navigation anchors.
-* **Modern Typography & Icons**: Integrated web fonts and icon assets for polished presentation.
+## 1. Project Overview
+
+**Food Circle** is a responsive web landing page designed for a premium culinary and restaurant business. Built with **HTML5**, **CSS3**, **Bootstrap**, and **JavaScript**, it delivers an engaging dining experience showcasing chef specialties, categorized food menus, customer testimonials, and reservation details.
 
 ---
 
-## Technologies Used
-* **HTML5**
-* **CSS3** (Custom stylesheets)
-* **Bootstrap** (Responsive layout grid)
-* **JavaScript** (Interactive elements)
-* **FontAwesome / Webfonts** (Iconography)
+## 2. Key UI Sections
+
+* **Hero Showcase**: High-impact introductory banner with brand statement and primary call-to-action buttons.
+* **About the Restaurant**: Storytelling section detailing culinary philosophy, fresh ingredients, and chef expertise.
+* **Menu Grid**: Categorized presentation of appetizers, signature dishes, and beverages with pricing.
+* **Special Offers & Features**: Promotional spotlight cards highlighting seasonal delicacies.
+* **Footer & Contact**: Business hours, location address, social channels, and reservation inquiry form.
 
 ---
 
-## Usage
+## 3. Technology Stack
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/eslamgomaa01/projec-3.git
-   cd projec-3
-   ```
+* **HTML5**: Semantic sectioning (`<header>`, `<nav>`, `<section>`, `<footer>`).
+* **CSS3**: Custom layout stylesheets, typography styling, and smooth transition effects.
+* **Bootstrap**: Responsive container, row, and column layout grid.
+* **JavaScript**: Interactive mobile navigation toggle and UI events.
+* **FontAwesome / Webfonts**: Iconography for culinary categories and contact details.
 
-2. **Open in browser**:
-   Open `index.html` directly in any browser.
+---
+
+## 4. Project Directory
+
+```
+projec-3/
+├── Css/
+│   ├── bootstrap.min.css   # Bootstrap responsive framework
+│   ├── all.css             # FontAwesome icon styles
+│   └── style.css           # Custom styling and color palette
+├── js/                     # Client scripts
+├── images/                 # Culinary photography and dish assets
+├── webfonts/               # FontAwesome web font binaries
+├── index.html              # Landing page markup
+└── README.md               # Documentation
+```
+
+---
+
+## 5. Usage
+
+```bash
+# 1. Clone repository
+git clone https://github.com/eslamgomaa01/projec-3.git
+cd projec-3
+
+# 2. Open index.html in any browser
+```
 
 ---
 
 ## Author
+
 **Eslam Gomaa**
 * **GitHub**: [@eslamgomaa01](https://github.com/eslamgomaa01)
 * **LinkedIn**: [eslam-gomaa](https://www.linkedin.com/in/eslam-gomaa-b886b3213/)
